@@ -1,0 +1,26 @@
+employee_id,first_name,last_name,email,phone,department,position,salary,hire_date,manager,skills,location,status
+101,John,Smith,john.smith@company.com,555-0101,Engineering,Senior Software Engineer,95000,2020-03-15,Mary Johnson,"Python, JavaScript, AWS, Docker",New York,Active
+102,Sarah,Johnson,sarah.johnson@company.com,555-0102,Engineering,Engineering Manager,125000,2018-06-01,David Lee,"Leadership, Python, System Design, Agile",New York,Active
+103,Michael,Williams,michael.williams@company.com,555-0103,Marketing,Marketing Specialist,65000,2021-08-10,Lisa Chen,"SEO, Content Marketing, Social Media",Los Angeles,Active
+104,Emily,Brown,emily.brown@company.com,555-0104,Human Resources,HR Manager,85000,2019-04-20,David Lee,"Recruitment, Employee Relations, HRIS",Chicago,Active
+105,David,Lee,david.lee@company.com,555-0105,Executive,Chief Technology Officer,180000,2017-01-15,,"Strategic Planning, Technology Leadership, Cloud Architecture",New York,Active
+106,Lisa,Chen,lisa.chen@company.com,555-0106,Marketing,Marketing Director,115000,2018-09-12,David Lee,"Brand Strategy, Digital Marketing, Team Management",Los Angeles,Active
+107,James,Wilson,james.wilson@company.com,555-0107,Engineering,Software Engineer,78000,2022-02-01,Sarah Johnson,"Java, Spring Boot, MySQL, Git",New York,Active
+108,Jennifer,Garcia,jennifer.garcia@company.com,555-0108,Sales,Sales Representative,55000,2021-11-05,Robert Martinez,"CRM, Negotiation, Customer Relations",Miami,Active
+109,Robert,Martinez,robert.martinez@company.com,555-0109,Sales,Sales Manager,95000,2019-07-18,David Lee,"Sales Strategy, Team Leadership, B2B Sales",Miami,Active
+110,Maria,Rodriguez,maria.rodriguez@company.com,555-0110,Engineering,DevOps Engineer,88000,2020-10-22,Sarah Johnson,"Kubernetes, CI/CD, Terraform, Monitoring",Austin,Active
+111,William,Anderson,william.anderson@company.com,555-0111,Finance,Financial Analyst,72000,2021-05-14,Patricia Taylor,"Financial Modeling, Excel, SQL, Reporting",Chicago,Active
+112,Patricia,Taylor,patricia.taylor@company.com,555-0112,Finance,Finance Director,120000,2018-03-08,David Lee,"Financial Planning, Budgeting, Compliance",Chicago,Active
+113,Christopher,Thomas,christopher.thomas@company.com,555-0113,Engineering,Full Stack Developer,82000,2021-09-30,Sarah Johnson,"React, Node.js, MongoDB, GraphQL",Seattle,Active
+114,Linda,Jackson,linda.jackson@company.com,555-0114,Customer Support,Support Team Lead,68000,2020-06-17,Mark White,"Customer Service, Technical Support, Training",Remote,Active
+115,Mark,White,mark.white@company.com,555-0115,Operations,Operations Manager,95000,2019-02-25,David Lee,"Process Optimization, Project Management, Logistics",Boston,Active
+116,Barbara,Harris,barbara.harris@company.com,555-0116,Engineering,QA Engineer,71000,2022-01-10,Sarah Johnson,"Test Automation, Selenium, API Testing, Agile",New York,Active
+117,Richard,Martin,richard.martin@company.com,555-0117,Product,Product Manager,105000,2020-05-08,David Lee,"Product Strategy, User Research, Roadmapping, Analytics",San Francisco,Active
+118,Susan,Thompson,susan.thompson@company.com,555-0118,Design,UX/UI Designer,77000,2021-03-22,Richard Martin,"Figma, User Research, Prototyping, Design Systems",San Francisco,Active
+119,Joseph,White,joseph.white@company.com,555-0119,Engineering,Data Engineer,90000,2020-11-14,Sarah Johnson,"Apache Spark, Python, SQL, Data Pipelines",Austin,Active
+120,Jessica,Lopez,jessica.lopez@company.com,555-0120,Marketing,Content Writer,58000,2022-04-01,Lisa Chen,"Content Creation, SEO Writing, Social Media",Remote,Active
+121,Thomas,Lee,thomas.lee@company.com,555-0121,Engineering,Machine Learning Engineer,98000,2021-07-19,Sarah Johnson,"TensorFlow, PyTorch, NLP, Computer Vision",Seattle,Active
+122,Nancy,Walker,nancy.walker@company.com,555-0122,Human Resources,Recruiter,62000,2021-10-05,Emily Brown,"Talent Acquisition, Interviewing, LinkedIn Recruiting",Chicago,Active
+123,Daniel,Hall,daniel.hall@company.com,555-0123,Sales,Account Executive,68000,2022-02-14,Robert Martinez,"Sales Presentations, Account Management, Salesforce",Miami,Active
+124,Karen,Allen,karen.allen@company.com,555-0124,Customer Support,Customer Support Specialist,52000,2022-06-20,Linda Jackson,"Help Desk, Zendesk, Communication Skills",Remote,Active
+125,Steven,Young,steven.young@company.com,555-0125,Engineering,Security Engineer,92000,2020-08-30,Sarah Johnson,"Security Auditing, Penetration Testing, Cryptography",Boston,Active
